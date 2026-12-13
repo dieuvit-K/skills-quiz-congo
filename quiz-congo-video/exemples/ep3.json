@@ -1,0 +1,101 @@
+{
+  "episode": 3,
+  "voix": "Bodi",
+  "musique": "house-vibez",
+  "accroche": {
+    "question": "Combien de départements compte le Congo ?",
+    "tampon": "ATTENTION, PIÈGE !"
+  },
+  "questions": [
+    {
+      "niveau": "FACILE",
+      "annonce": "Première question.",
+      "question": "Combien de départements compte aujourd'hui la République du Congo ?",
+      "mots_cles": ["départements"],
+      "choix": [
+        {"ecran": "10 départements", "voix": "dix"},
+        {"ecran": "12 départements", "voix": "douze"},
+        {"ecran": "15 départements", "voix": "quinze"},
+        {"ecran": "18 départements", "voix": "dix-huit"}
+      ],
+      "bonne": 2,
+      "relance": {"ecran": "Vous avez dit 12 ? Réfléchissez bien…", "voix": "Vous avez dit douze ? Réfléchissez bien..."},
+      "etiquette_rebours": "ATTENTION AU PIÈGE !",
+      "rebours": 3,
+      "reponse_voix": "C : quinze départements !",
+      "explication": ["Depuis deux mille vingt-quatre, le Congo n'en compte plus douze, mais quinze."],
+      "visuel": {"type": "nombre", "de": 12, "a": 15, "etiquette": "DÉPARTEMENTS", "puces": ["DEPUIS 2024"]}
+    },
+    {
+      "niveau": "FACILE",
+      "annonce": "Question deux.",
+      "question": {"ecran": "Que veut dire le sigle CFCO ?", "voix": "Que veut dire le sigle C. F. C. O. ?"},
+      "mots_cles": ["CFCO"],
+      "choix": [
+        "Compagnie des chemins de fer de l'Ouest",
+        "Chemin de fer Congo-Océan",
+        "Chemin ferroviaire du Centre-Ouest",
+        "Compagnie ferroviaire du Congo"
+      ],
+      "bonne": 1,
+      "relance": {"ecran": "Un sigle qu'on entend partout… Votre réponse ?", "voix": "Un sigle qu'on entend partout au Congo... Votre réponse ?"},
+      "etiquette_rebours": "VOTRE RÉPONSE ?",
+      "rebours": 3,
+      "reponse_voix": "B : Chemin de fer Congo-Océan !",
+      "explication": ["La ligne historique qui relie Brazzaville à Pointe-Noire."],
+      "visuel": {"type": "carte", "ligne": true,
+                 "points": [{"nom": "POINTE-NOIRE", "lat": -4.7761, "lon": 11.8635},
+                            {"nom": "BRAZZAVILLE", "lat": -4.2634, "lon": 15.2832}],
+                 "puces": []}
+    },
+    {
+      "niveau": "MOYEN",
+      "annonce": "Question trois.",
+      "question": "Quel est le point le plus haut du Congo ?",
+      "mots_cles": ["point", "plus", "haut"],
+      "choix": ["Les plateaux Batéké", "Le massif du Mayombe", "Le mont Nabemba", "Le massif du Chaillu"],
+      "bonne": 2,
+      "relance": "Indice : son nom, vous le voyez peut-être tous les jours à Brazzaville...",
+      "etiquette_rebours": "RÉFLÉCHISSEZ BIEN !",
+      "rebours": 3,
+      "reponse_voix": "C : le mont Nabemba !",
+      "explication": ["Environ mille vingt mètres, dans la Sangha.", "Et oui : la tour Nabemba de Brazzaville porte son nom."],
+      "visuel": {"type": "nombre", "de": 0, "a": 1020, "suffixe": " m", "etiquette": "DANS LA SANGHA", "puces": ["TOUR NABEMBA · BRAZZAVILLE"]}
+    },
+    {
+      "niveau": "DIFFICILE",
+      "annonce": "Question quatre, pour les passionnés d'histoire !",
+      "question": "En quelle année Pierre Savorgnan de Brazza a-t-il créé le poste qui deviendra Brazzaville ?",
+      "mots_cles": ["année", "Brazzaville"],
+      "choix": [
+        {"ecran": "1880", "voix": "mille huit cent quatre-vingts"},
+        {"ecran": "1890", "voix": "mille huit cent quatre-vingt-dix"},
+        {"ecran": "1905", "voix": "mille neuf cent cinq"},
+        {"ecran": "1910", "voix": "mille neuf cent dix"}
+      ],
+      "bonne": 0,
+      "relance": null,
+      "etiquette_rebours": "FAITES VOTRE CHOIX !",
+      "rebours": 3,
+      "reponse_voix": "A : mille huit cent quatre-vingts !",
+      "explication": ["Le trois octobre mille huit cent quatre-vingts, le poste de Mfoa est créé.", "Il prendra ensuite le nom de Brazzaville."],
+      "visuel": {"type": "tableau", "texte": "1880", "puces": ["3 OCTOBRE 1880 · POSTE DE MFOA", "→ BRAZZAVILLE"]}
+    },
+    {
+      "niveau": "EXPERT",
+      "annonce": "Dernière question, niveau expert ! C'est maintenant que tout se joue.",
+      "question": "Quel est le chef-lieu du Congo-Oubangui, l'un des nouveaux départements ?",
+      "mots_cles": ["chef-lieu", "Congo-Oubangui,"],
+      "choix": ["Impfondo", "Owando", "Mossaka", "Makoua"],
+      "bonne": 2,
+      "relance": "Cinq secondes... et pas de tricherie !",
+      "etiquette_rebours": "DERNIER POINT !",
+      "rebours": 5,
+      "reponse_voix": "C : Mossaka !",
+      "explication": [],
+      "visuel": {"type": "carte", "ligne": false,
+                 "points": [{"nom": "MOSSAKA", "lat": -1.2317, "lon": 16.8031}],
+                 "puces": ["CHEF-LIEU DU CONGO-OUBANGUI"]}
+    }
+  ]
+}
